@@ -1,4 +1,3 @@
-#include "luajit/lauxlib.h"
 #include "main.h"
 #include "state.h"
 #include "textures.h"

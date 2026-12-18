@@ -21,6 +21,7 @@ Notes {
 	- WARNING: A bunch of breaking changes were introduced for consistency, they shouldn't affect many users but be careful.
 	Sorry for the inconvenience... it makes me sad because those changes should have been introduced before raylib 6.0 release.
 	https://github.com/raysan5/raylib/compare/a627cd5b6539...98efce4b0d2b
+    - Could postpone gesture implementation until raylib redesign.
 }
 
 Needs Testing {

@@ -1,5 +1,3 @@
-#include "luajit/lauxlib.h"
-#include "luajit/lua.h"
 #include "main.h"
 #include "raylib.h"
 #include "state.h"
@@ -4290,7 +4288,7 @@ int lcoreGetBufferElementSize( lua_State* L ) {
 }
 
 /*
-> size = RL.GetBufferElementTypeSize( Buffer buffer )
+> size = RL.GetBufferElementTypeSize( int type )
 
 Get buffer element type size in bytes
 

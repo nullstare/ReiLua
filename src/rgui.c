@@ -1,5 +1,3 @@
-#include "luajit/lauxlib.h"
-#include "luajit/lua.h"
 #include "main.h"
 #include "state.h"
 #include "rgui.h"

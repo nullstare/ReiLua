@@ -12,6 +12,7 @@ DETAILED CHANGES:
 	__gc finalizers run on a separate VM-thread lua_State, not in main state. GC Unloads do not call
 	luaCallUnload directly anymore, but instead puts them into a queue and unload them on main state.
 	- FIXED: GetBufferDataAs was reading from wrong position.
+	- FIXED: Few c files were including luajit/lauxlib.h and luajit/lua.h for some reason.
 
 ------------------------------------------------------------------------
 Release:	ReiLua version 1.0.0		Using raylib 6.0 and raygui 5.0
